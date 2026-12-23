@@ -1,0 +1,16 @@
+{
+  "bgm_enabled": true,
+  "sfx_enabled": true,
+  "fullscreen": false,
+  "show_cam_preview": true,
+  "head_sensitivity": 3.0,
+  "blink_threshold": 0.85,
+  "level_deaths": [
+    9,
+    4,
+    1,
+    11
+  ],
+  "best_clear_attempts": 1,
+  "sound_enabled": false
+}
